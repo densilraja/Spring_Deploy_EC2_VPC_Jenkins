@@ -210,7 +210,7 @@ sudo mysql
 ## Step 5: Create Remote Root User
 
 ```sql
-CREATE USER IF NOT EXISTS 'root'@'%' IDENTIFIED BY '1234';
+CREATE USER IF NOT EXISTS 'root'@'%' IDENTIFIED BY 'your-db-password';
 
 GRANT ALL PRIVILEGES ON *.* TO 'root'@'%' WITH GRANT OPTION;
 
@@ -470,3 +470,7 @@ MySQL Database Server (3306)
 **Prepared By:** sak_shetty
 
 **Role:** DevOps Engineer
+
+## Secrets
+
+Database credentials are not stored in this repo. Copy `.env.example` to `.env` (it is git-ignored), fill in your values, and export them before running, or set `DB_URL`, `DB_USERNAME` and `DB_PASSWORD` as environment variables or Jenkins credentials.
